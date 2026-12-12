@@ -1,0 +1,380 @@
+[
+ {
+  "id": "artificial-cells-nanomedicine-and-biotechnology-2169-1401",
+  "title": "Artificial Cells Nanomedicine and Biotechnology",
+  "issn": "2169-1401",
+  "publisher": "Taylor & Francis Group",
+  "indexes": [
+   "SCIE"
+  ],
+  "jif": 5.6,
+  "cas25": 2,
+  "reasons": [
+   "2020 预警：高"
+  ],
+  "severity": "severe"
+ },
+ {
+  "id": "biofactors-0951-6433",
+  "title": "BIOFACTORS",
+  "issn": "0951-6433",
+  "publisher": "WILEY",
+  "indexes": [
+   "SCIE"
+  ],
+  "jif": 5.2,
+  "cas25": 3,
+  "reasons": [
+   "2021 预警：高"
+  ],
+  "severity": "severe"
+ },
+ {
+  "id": "boundary-value-problems-1687-2770",
+  "title": "Boundary Value Problems",
+  "issn": "1687-2770",
+  "publisher": "SpringerOpen",
+  "indexes": [
+   "SCIE"
+  ],
+  "jif": 2.3,
+  "cas25": 4,
+  "reasons": [
+   "2020 预警：高"
+  ],
+  "severity": "severe"
+ },
+ {
+  "id": "cancers-2072-6694",
+  "title": "Cancers",
+  "issn": "2072-6694",
+  "publisher": "Mdpi",
+  "indexes": [
+   "SCIE"
+  ],
+  "jif": 4.8,
+  "cas25": 3,
+  "reasons": [
+   "2024 预警：引用操纵"
+  ],
+  "severity": "severe"
+ },
+ {
+  "id": "computers-electrical-engineering-0045-7906",
+  "title": "COMPUTERS & ELECTRICAL ENGINEERING",
+  "issn": "0045-7906",
+  "publisher": "Pergamon-ELSEVIER Science Ltd.",
+  "indexes": [
+   "SCIE"
+  ],
+  "jif": 5.5,
+  "cas25": 3,
+  "reasons": [
+   "2025 预警：论文工厂"
+  ],
+  "severity": "severe"
+ },
+ {
+  "id": "connection-science-0954-0091",
+  "title": "CONNECTION SCIENCE",
+  "issn": "0954-0091",
+  "publisher": "Taylor & Francis Group",
+  "indexes": [
+   "SCIE"
+  ],
+  "jif": 3.0,
+  "cas25": 3,
+  "reasons": [
+   "2024 预警：论文工厂"
+  ],
+  "severity": "severe"
+ },
+ {
+  "id": "diagnostics-2075-4418",
+  "title": "Diagnostics",
+  "issn": "2075-4418",
+  "publisher": "Mdpi Ag",
+  "indexes": [
+   "SCIE"
+  ],
+  "jif": 3.8,
+  "cas25": 3,
+  "reasons": [
+   "2024 预警：引用操纵"
+  ],
+  "severity": "severe"
+ },
+ {
+  "id": "experimental-and-molecular-pathology-0014-4800",
+  "title": "EXPERIMENTAL AND MOLECULAR PATHOLOGY",
+  "issn": "0014-4800",
+  "publisher": "Elsevier",
+  "indexes": [
+   "SCIE"
+  ],
+  "jif": 4.1,
+  "cas25": 4,
+  "reasons": [
+   "2021 预警：高"
+  ],
+  "severity": "severe"
+ },
+ {
+  "id": "fuel-0016-2361",
+  "title": "Fuel",
+  "issn": "0016-2361",
+  "publisher": "ELSEVIER Science Ltd.",
+  "indexes": [
+   "SCIE"
+  ],
+  "jif": 7.8,
+  "cas25": 2,
+  "reasons": [
+   "2024 预警：引用操纵"
+  ],
+  "severity": "severe"
+ },
+ {
+  "id": "inorganic-and-nano-metal-chemistry-2470-1556",
+  "title": "Inorganic and Nano-Metal Chemistry",
+  "issn": "2470-1556",
+  "publisher": "TAYLOR & FRANCIS Inc.",
+  "indexes": [
+   "SCIE"
+  ],
+  "jif": 1.7,
+  "cas25": 4,
+  "reasons": [
+   "2023 预警：高"
+  ],
+  "severity": "severe"
+ },
+ {
+  "id": "international-journal-of-clinical-and-experimental-medicine-1940-5901",
+  "title": "International Journal of Clinical and Experimental Medicine",
+  "issn": "1940-5901",
+  "publisher": "E-Century Publishing Corp",
+  "indexes": [
+   "ESCI"
+  ],
+  "jif": 0.6,
+  "cas25": 4,
+  "reasons": [
+   "2020 预警：高"
+  ],
+  "severity": "severe"
+ },
+ {
+  "id": "international-journal-of-clinical-and-experimental-pathology-1936-2625",
+  "title": "International Journal of Clinical and Experimental Pathology",
+  "issn": "1936-2625",
+  "publisher": "E-Century Publishing Corp",
+  "indexes": [
+   "ESCI"
+  ],
+  "jif": 1.3,
+  "cas25": 4,
+  "reasons": [
+   "2020 预警：高"
+  ],
+  "severity": "severe"
+ },
+ {
+  "id": "journal-of-cellular-biochemistry-0730-2312",
+  "title": "JOURNAL OF CELLULAR BIOCHEMISTRY",
+  "issn": "0730-2312",
+  "publisher": "WILEY",
+  "indexes": [
+   "SCIE"
+  ],
+  "jif": 3.0,
+  "cas25": 3,
+  "reasons": [
+   "2020 预警：高"
+  ],
+  "severity": "severe"
+ },
+ {
+  "id": "journal-of-clinical-medicine-2077-0383",
+  "title": "Journal of Clinical Medicine",
+  "issn": "2077-0383",
+  "publisher": "Mdpi",
+  "indexes": [
+   "SCIE"
+  ],
+  "jif": 3.3,
+  "cas25": 3,
+  "reasons": [
+   "2024 预警：引用操纵"
+  ],
+  "severity": "severe"
+ },
+ {
+  "id": "journal-of-nanoelectronics-and-optoelectronics-1555-130X",
+  "title": "Journal of Nanoelectronics and Optoelectronics",
+  "issn": "1555-130X",
+  "publisher": "American Scientific Publishers",
+  "indexes": [
+   "SCIE"
+  ],
+  "jif": 0.6,
+  "cas25": 4,
+  "reasons": [
+   "2024 预警：论文工厂、中国作者占比畸高"
+  ],
+  "severity": "severe"
+ },
+ {
+  "id": "journal-of-sensors-1687-725X",
+  "title": "Journal of Sensors",
+  "issn": "1687-725X",
+  "publisher": "WILEY",
+  "indexes": [
+   "SCIE"
+  ],
+  "jif": 1.9,
+  "cas25": 4,
+  "reasons": [
+   "2024 预警：论文工厂、中国作者占比畸高"
+  ],
+  "severity": "severe"
+ },
+ {
+  "id": "journal-of-structural-chemistry-0022-4766",
+  "title": "JOURNAL OF STRUCTURAL CHEMISTRY",
+  "issn": "0022-4766",
+  "publisher": "Pleiades Publishing Inc.",
+  "indexes": [
+   "SCIE"
+  ],
+  "jif": 1.5,
+  "cas25": 4,
+  "reasons": [
+   "2023 预警：高"
+  ],
+  "severity": "severe"
+ },
+ {
+  "id": "medicine-0025-7974",
+  "title": "MEDICINE",
+  "issn": "0025-7974",
+  "publisher": "Wolters Kluwer",
+  "indexes": [
+   "SCIE"
+  ],
+  "jif": 2.0,
+  "cas25": 4,
+  "reasons": [
+   "2020 预警：高"
+  ],
+  "severity": "severe"
+ },
+ {
+  "id": "microprocessors-and-microsystems-0141-9331",
+  "title": "MICROPROCESSORS AND MICROSYSTEMS",
+  "issn": "0141-9331",
+  "publisher": "ELSEVIER",
+  "indexes": [
+   "SCIE"
+  ],
+  "jif": 2.5,
+  "cas25": 4,
+  "reasons": [
+   "2023 预警：高",
+   "2021 预警：高"
+  ],
+  "severity": "severe"
+ },
+ {
+  "id": "molecular-therapy-nucleic-acids-2162-2531",
+  "title": "Molecular Therapy Nucleic Acids",
+  "issn": "2162-2531",
+  "publisher": "Elsevier",
+  "indexes": [
+   "SCIE"
+  ],
+  "jif": 6.5,
+  "cas25": 2,
+  "reasons": [
+   "2021 预警：高"
+  ],
+  "severity": "severe"
+ },
+ {
+  "id": "natural-resources-forum-1477-8947",
+  "title": "NATURAL RESOURCES FORUM",
+  "issn": "1477-8947",
+  "publisher": "WILEY",
+  "indexes": [
+   "SCIE",
+   "SSCI"
+  ],
+  "jif": 4.7,
+  "cas25": 4,
+  "reasons": [
+   "2025 预警：论文工厂"
+  ],
+  "severity": "severe"
+ },
+ {
+  "id": "numerical-heat-transfer-part-a-applications-1040-7782",
+  "title": "NUMERICAL HEAT TRANSFER PART A-APPLICATIONS",
+  "issn": "1040-7782",
+  "publisher": "TAYLOR & FRANCIS Inc.",
+  "indexes": [
+   "SCIE"
+  ],
+  "jif": 3.8,
+  "cas25": 3,
+  "reasons": [
+   "2025 预警：论文工厂"
+  ],
+  "severity": "severe"
+ },
+ {
+  "id": "pharmazie-0031-7144",
+  "title": "PHARMAZIE",
+  "issn": "0031-7144",
+  "publisher": "Avoxa-Mediengruppe Deutscher Apotheker GmbH",
+  "indexes": [
+   "SCIE"
+  ],
+  "jif": 0.7,
+  "cas25": 4,
+  "reasons": [
+   "2023 预警：高",
+   "2021 预警：高"
+  ],
+  "severity": "severe"
+ },
+ {
+  "id": "radiologia-medica-0033-8362",
+  "title": "Radiologia Medica",
+  "issn": "0033-8362",
+  "publisher": "SPRINGER-Verlag Italia Srl",
+  "indexes": [
+   "SCIE"
+  ],
+  "jif": 5.3,
+  "cas25": 2,
+  "reasons": [
+   "2024 预警：引用操纵"
+  ],
+  "severity": "severe"
+ },
+ {
+  "id": "wireless-personal-communications-0929-6212",
+  "title": "WIRELESS PERSONAL COMMUNICATIONS",
+  "issn": "0929-6212",
+  "publisher": "SPRINGER",
+  "indexes": [
+   "SCIE"
+  ],
+  "jif": 1.9,
+  "cas25": 4,
+  "reasons": [
+   "2025 预警：论文工厂"
+  ],
+  "severity": "severe"
+ }
+]
